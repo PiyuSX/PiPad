@@ -3,10 +3,11 @@ title: "PiPad"
 github: "https://github.com/PiyuSX/PiPad"
 description: "A custom macro pad"
 created_at: "2026-11-07"
-total_time: "21h 42m"
+total_time: "23h 42m"
 ---
 
 # November 7, 2026: Made the Schematics
+<!-- fabricate:entry 2340 -->
 
 Ahh i was watching Joe Scotto tutorial for KI CAD "How to Design Mechanical Keyboard PCBs with Kicad
 " cuz i was totally begginer and still struggling from 2-3 hours for basics but Still havent figured out what the error was but i fixed it eventually. 
@@ -21,7 +22,8 @@ SO i have Made the schematics and in the PCB way and going on
 
 **Total time spent: 3h 30m**
 
-# November 7, 2026: More on PCB
+# November 7, 2026 (entry 2): More on PCB
+<!-- fabricate:entry 2343 -->
 
 I made this upto here so The thing is i forgot to add the battery and the knob so next i will be doing is updating the schematics and then im coming back soon
 
@@ -29,7 +31,8 @@ I made this upto here so The thing is i forgot to add the battery and the knob s
 
 **Total time spent: 1h 48m**
 
-# November 7, 2026: PCB design
+# November 7, 2026 (entry 3): PCB design
+<!-- fabricate:entry 2348 -->
 
 I forgotted to add knob so i did it and there was some error in the 3d files so i downloaded it from external site and I attached the knob so this will be gonna the final Layout for this PiPad
 
@@ -41,7 +44,8 @@ Since im lil bit new so im taking much more time than a begginer and i followed 
 
 **Total time spent: 1h**
 
-# November 8, 2026: Routed the PCB 
+# November 8, 2026: Routed the PCB
+<!-- fabricate:entry 2385 -->
 
 Hmm today I fixed some errors , I today did the Wires routing part and I moved the board in left to that dont interfare with the Pins of the knob and the PCB parts are finally done and i Have produced the gerbers.zip using Fabricate plugin and Moving next to CAD.
 
@@ -50,7 +54,8 @@ Hmm today I fixed some errors , I today did the Wires routing part and I moved t
 
 **Total time spent: 3h**
 
-# November 9, 2026: PCB CASE 
+# November 9, 2026: PCB CASE
+<!-- fabricate:entry 2492 -->
 
 ![](https://fabricate.hackclub-assets.com/6d526324db2ecc94792b19d7aa9824a569fd59df43cafc86b7c243de64fe5d5e/image-png/image.png)
 
@@ -62,14 +67,16 @@ This much hours cuz im begginer and have to consume lots of tutorial for The 3d 
 
 **Total time spent: 4h**
 
-# November 9, 2026: CAD CASE 
+# November 9, 2026 (entry 2): CAD CASE
+<!-- fabricate:entry 2499 -->
 
 ![](https://fabricate.hackclub-assets.com/f5aac75550aa3536496ca781e386aae4b5427bb1eca66cd107733879ca0fcdb5/image-png/image.png)
 As of OCD i redesined the whole case and still have some errors but fixing it tommorrow and with the the case is also 70% completed and Probably next i will be writing the Firmware
 
 **Total time spent: 3h**
 
-# November 10, 2026: More on Case 
+# November 10, 2026: More on Case
+<!-- fabricate:entry 2546 -->
 
 SO today i completed the total Case , i smoothed the Edges and Made hole for display and Added screw poles and The Case is all done next I will be going to Make The Firmware
 
@@ -78,7 +85,8 @@ SO today i completed the total Case , i smoothed the Edges and Made hole for dis
 
 **Total time spent: 1h 30m**
 
-# November 10, 2026: Firmware
+# November 10, 2026 (entry 2): Firmware
+<!-- fabricate:entry 2558 -->
 
 I wrote the Firmware with QMK and its passing here but havent tested yet in the hardware cuz im broke to afford and I made it like 4 profiles with 9 keys so total 36 macros and its going from 
 
@@ -98,6 +106,7 @@ so Thats it
 **Total time spent: 1h 48m**
 
 # November 23, 2026: Fixed the Flaws
+<!-- fabricate:entry 3761 -->
 
 ![](https://fabricate.hackclub-assets.com/0367e3f10b9d2fb983bf55935870de6dc577be502cd6abaf355f4f0623046a7d/image-png/image.png)
 
@@ -119,7 +128,8 @@ I checked the assembly for overlaps and the top plate does not collied anything 
 
 **Total time spent: 2h**
 
-# November 23, 2026: Small Note for Reviwer
+# November 23, 2026 (entry 2): Small Note for Reviwer
+<!-- fabricate:entry 3764 -->
 
 If its possible then don't give me grant and just ship me the 3d,pcb and items to Nepal. Cuz if you guy's will even give me 100$ grants its not possible to Build in my country due to Extreme High price here.
 
@@ -132,3 +142,17 @@ And neither Amazon or any international Site works here
 in the image i have attached a sample of my Local ecom and see how expensive its here
 
 **Total time spent: 6m**
+
+# December 15, 2026: Design Improvements Update
+<!-- fabricate:entry 6346 -->
+
+After receiving feedback from reviewers, i fixed the issues in my orginal design.
+
+I improved the PCB routing , corrected Readme screenshots to match actual screen shots, and also provided the files asked by reviwers and 
+I also added all cart screenshots
+
+And like It's all US address cart , in my country they aren't available and if available then its too expensive.
+
+![](https://fabricate.hackclub-assets.com/0367e3f10b9d2fb983bf55935870de6dc577be502cd6abaf355f4f0623046a7d/image-png/image.png)
+
+**Total time spent: 2h**
